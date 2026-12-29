@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0">
+  <servers>
+    <server>
+      <id>internal-repo</id>
+      <username>deploy</username>
+      <password>s3cretDeployPass</password>
+    </server>
+    <server>
+      <id>encrypted-repo</id>
+      <username>deploy</username>
+      <password>{jSMOWnoPFgsHVpMvz5VrIt5kRbzGpI8u+9EF1iFQyJQ=}</password>
+    </server>
+  </servers>
+  <mirrors>
+    <mirror>
+      <id>company-mirror</id>
+      <url>http://mirror.example.com/maven2</url>
+      <mirrorOf>central</mirrorOf>
+    </mirror>
+  </mirrors>
+</settings>
